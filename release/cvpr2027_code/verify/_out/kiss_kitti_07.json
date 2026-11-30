@@ -1,0 +1,129 @@
+{
+ "seq": "kitti/07",
+ "mode": "kiss",
+ "ref_cache": "data/preprocessed_v2_odom/cache_fecdaef7_kitti_test_07.npz",
+ "ref_spec": "data/preprocessed_v2_odom_bevclip/testspec_kitti_07.npz",
+ "timings_s": {
+  "read_index": 0.02307415008544922,
+  "odometry": 59.84596276283264,
+  "keyframes": 0.005415439605712891,
+  "encoding": 12.755609035491943,
+  "n_scans": 1101,
+  "n_keyframes": 647
+ },
+ "wall_s": 72.6306414604187,
+ "reader": {
+  "n_scans": 1101,
+  "n_scans_ref": 1101,
+  "timestamps": {
+   "shape": [
+    1101
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  },
+  "poses_gt": {
+   "shape": [
+    1101,
+    4,
+    4
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  }
+ },
+ "keyframes_on_cached_poses": {
+  "n_mine": 647,
+  "n_ref": 647,
+  "identical": true,
+  "n_common": 647,
+  "jaccard": 1.0,
+  "first_divergence_index": null
+ },
+ "keyframes_output": {
+  "n_mine": 647,
+  "n_ref": 647,
+  "identical": true,
+  "n_common": 647,
+  "jaccard": 1.0,
+  "first_divergence_index": null
+ },
+ "odometry_poses_vs_ref": {
+  "shape": [
+   1101,
+   4,
+   4
+  ],
+  "max_abs": 2.5579538487363607e-13,
+  "max_rel_to_scale": 1.3608064205412564e-15,
+  "max_rel_elem": 3.858079006146088e-11,
+  "exact_rate": 0.39736603088101724,
+  "exact_rows": 0.0009082652134423251
+ },
+ "odometry_translation_max_m": 2.5579538487363607e-13,
+ "fields_on_common_keyframes": {
+  "timestamps": {
+   "shape": [
+    647
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  },
+  "poses": {
+   "shape": [
+    647,
+    4,
+    4
+   ],
+   "max_abs": 2.5579538487363607e-13,
+   "max_rel_to_scale": 1.3608064205412564e-15,
+   "max_rel_elem": 3.098743212069524e-11,
+   "exact_rate": 0.3972179289026275,
+   "exact_rows": 0.0015455950540958269
+  },
+  "poses_gt": {
+   "shape": [
+    647,
+    4,
+    4
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  },
+  "d": {
+   "shape": [
+    647,
+    288
+   ],
+   "max_abs": 0.0009765625,
+   "max_rel_to_scale": 1.0756603344335545e-07,
+   "max_rel_elem": 0.0012429048035731407,
+   "exact_rate": 0.3590020178602095,
+   "exact_rows": 0.0
+  },
+  "z": {
+   "shape": [
+    647,
+    16,
+    8
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  }
+ }
+}

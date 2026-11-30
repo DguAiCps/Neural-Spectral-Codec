@@ -1,0 +1,1053 @@
+{
+ "device": "cuda",
+ "sequences": {
+  "kitti/00": {
+   "nodes": 3489,
+   "graph": {
+    "d": {
+     "shape": [
+      3489,
+      288
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "edges": {
+     "shape": [
+      2,
+      34860
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "geometry": {
+     "shape": [
+      34860,
+      2
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "edge_attr_unused_cols_const": true,
+    "spectrum": {
+     "shape": [
+      3489,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "neighbour": {
+     "shape": [
+      3489,
+      11
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "mask": {
+     "shape": [
+      3489,
+      11
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "phase": {
+     "shape": [
+      3489,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    }
+   },
+   "uniform_subtraction": {
+    "shape": [
+     3489,
+     16,
+     8
+    ],
+    "bitwise": true,
+    "max_abs": 0.0
+   },
+   "s4": {
+    "z_refined": {
+     "shape": [
+      3489,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       34860,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       34860,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   },
+   "s5": {
+    "z_refined": {
+     "shape": [
+      3489,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       34860,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       34860,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   },
+   "s6": {
+    "z_refined": {
+     "shape": [
+      3489,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       34860,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       34860,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   }
+  },
+  "kitti360/0000": {
+   "nodes": 8089,
+   "graph": {
+    "d": {
+     "shape": [
+      8089,
+      288
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "edges": {
+     "shape": [
+      2,
+      80860
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "geometry": {
+     "shape": [
+      80860,
+      2
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "edge_attr_unused_cols_const": true,
+    "spectrum": {
+     "shape": [
+      8089,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "neighbour": {
+     "shape": [
+      8089,
+      11
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "mask": {
+     "shape": [
+      8089,
+      11
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "phase": {
+     "shape": [
+      8089,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    }
+   },
+   "uniform_subtraction": {
+    "shape": [
+     8089,
+     16,
+     8
+    ],
+    "bitwise": true,
+    "max_abs": 0.0
+   },
+   "s4": {
+    "z_refined": {
+     "shape": [
+      8089,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       80860,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       80860,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   },
+   "s5": {
+    "z_refined": {
+     "shape": [
+      8089,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       80860,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       80860,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   },
+   "s6": {
+    "z_refined": {
+     "shape": [
+      8089,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       80860,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       80860,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   }
+  },
+  "helipr/Town01": {
+   "nodes": 7716,
+   "graph": {
+    "d": {
+     "shape": [
+      7716,
+      288
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "edges": {
+     "shape": [
+      2,
+      77130
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "geometry": {
+     "shape": [
+      77130,
+      2
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "edge_attr_unused_cols_const": true,
+    "spectrum": {
+     "shape": [
+      7716,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "neighbour": {
+     "shape": [
+      7716,
+      11
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "mask": {
+     "shape": [
+      7716,
+      11
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "phase": {
+     "shape": [
+      7716,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    }
+   },
+   "uniform_subtraction": {
+    "shape": [
+     7716,
+     16,
+     8
+    ],
+    "bitwise": true,
+    "max_abs": 0.0
+   },
+   "s4": {
+    "z_refined": {
+     "shape": [
+      7716,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       77130,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       77130,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   },
+   "s5": {
+    "z_refined": {
+     "shape": [
+      7716,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       77130,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       77130,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   },
+   "s6": {
+    "z_refined": {
+     "shape": [
+      7716,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       77130,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       77130,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   }
+  },
+  "mulran/DCC01": {
+   "nodes": 4630,
+   "graph": {
+    "d": {
+     "shape": [
+      4630,
+      288
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "edges": {
+     "shape": [
+      2,
+      46270
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "geometry": {
+     "shape": [
+      46270,
+      2
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "edge_attr_unused_cols_const": true,
+    "spectrum": {
+     "shape": [
+      4630,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "neighbour": {
+     "shape": [
+      4630,
+      11
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "mask": {
+     "shape": [
+      4630,
+      11
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "phase": {
+     "shape": [
+      4630,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    }
+   },
+   "uniform_subtraction": {
+    "shape": [
+     4630,
+     16,
+     8
+    ],
+    "bitwise": true,
+    "max_abs": 0.0
+   },
+   "s4": {
+    "z_refined": {
+     "shape": [
+      4630,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       46270,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       46270,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   },
+   "s5": {
+    "z_refined": {
+     "shape": [
+      4630,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       46270,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       46270,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   },
+   "s6": {
+    "z_refined": {
+     "shape": [
+      4630,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       46270,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       46270,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   }
+  },
+  "nclt/2012-01-08": {
+   "nodes": 7071,
+   "graph": {
+    "d": {
+     "shape": [
+      7071,
+      288
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "edges": {
+     "shape": [
+      2,
+      70680
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "geometry": {
+     "shape": [
+      70680,
+      2
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "edge_attr_unused_cols_const": true,
+    "spectrum": {
+     "shape": [
+      7071,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "neighbour": {
+     "shape": [
+      7071,
+      11
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "mask": {
+     "shape": [
+      7071,
+      11
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "phase": {
+     "shape": [
+      7071,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    }
+   },
+   "uniform_subtraction": {
+    "shape": [
+     7071,
+     16,
+     8
+    ],
+    "bitwise": true,
+    "max_abs": 0.0
+   },
+   "s4": {
+    "z_refined": {
+     "shape": [
+      7071,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       70680,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       70680,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   },
+   "s5": {
+    "z_refined": {
+     "shape": [
+      7071,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       70680,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       70680,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   },
+   "s6": {
+    "z_refined": {
+     "shape": [
+      7071,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       70680,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       70680,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   }
+  },
+  "mcd/kth_day_06": {
+   "nodes": 1563,
+   "graph": {
+    "d": {
+     "shape": [
+      1563,
+      288
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "edges": {
+     "shape": [
+      2,
+      15600
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "geometry": {
+     "shape": [
+      15600,
+      2
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "edge_attr_unused_cols_const": true,
+    "spectrum": {
+     "shape": [
+      1563,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "neighbour": {
+     "shape": [
+      1563,
+      11
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "mask": {
+     "shape": [
+      1563,
+      11
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "phase": {
+     "shape": [
+      1563,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    }
+   },
+   "uniform_subtraction": {
+    "shape": [
+     1563,
+     16,
+     8
+    ],
+    "bitwise": true,
+    "max_abs": 0.0
+   },
+   "s4": {
+    "z_refined": {
+     "shape": [
+      1563,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       15600,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       15600,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   },
+   "s5": {
+    "z_refined": {
+     "shape": [
+      1563,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       15600,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       15600,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   },
+   "s6": {
+    "z_refined": {
+     "shape": [
+      1563,
+      16,
+      8
+     ],
+     "bitwise": true,
+     "max_abs": 0.0
+    },
+    "attention": [
+     {
+      "shape": [
+       15600,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     },
+     {
+      "shape": [
+       15600,
+       4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+     }
+    ],
+    "reference_strengths_all_minus_half": true
+   }
+  }
+ },
+ "init_seed1_equals_uniform": {
+  "shape": [
+   1563,
+   16,
+   8
+  ],
+  "bitwise": true,
+  "max_abs": 0.0
+ },
+ "init_seed1_params_vs_reference": {
+  "input_proj.weight": true,
+  "input_proj.bias": true,
+  "input_norm.weight": true,
+  "input_norm.bias": true,
+  "layer_norms.0.weight": true,
+  "layer_norms.0.bias": true,
+  "layer_norms.1.weight": true,
+  "layer_norms.1.bias": true,
+  "edge_encoder.type_embedding.weight": true,
+  "edge_encoder.mlp.0.weight": true,
+  "edge_encoder.mlp.0.bias": true,
+  "edge_encoder.mlp.2.weight": true,
+  "edge_encoder.mlp.2.bias": true,
+  "convs.0.query.weight": true,
+  "convs.0.key.weight": true,
+  "convs.0.value.weight": true,
+  "convs.0.geometry.0.weight": true,
+  "convs.0.geometry.0.bias": true,
+  "convs.0.geometry.2.weight": true,
+  "convs.0.geometry.2.bias": true,
+  "convs.1.query.weight": true,
+  "convs.1.key.weight": true,
+  "convs.1.value.weight": true,
+  "convs.1.geometry.0.weight": true,
+  "convs.1.geometry.0.bias": true,
+  "convs.1.geometry.2.weight": true,
+  "convs.1.geometry.2.bias": true
+ },
+ "init_seed4_equals_uniform": {
+  "shape": [
+   1563,
+   16,
+   8
+  ],
+  "bitwise": true,
+  "max_abs": 0.0
+ },
+ "init_seed4_params_vs_reference": {
+  "input_proj.weight": true,
+  "input_proj.bias": true,
+  "input_norm.weight": true,
+  "input_norm.bias": true,
+  "layer_norms.0.weight": true,
+  "layer_norms.0.bias": true,
+  "layer_norms.1.weight": true,
+  "layer_norms.1.bias": true,
+  "edge_encoder.type_embedding.weight": true,
+  "edge_encoder.mlp.0.weight": true,
+  "edge_encoder.mlp.0.bias": true,
+  "edge_encoder.mlp.2.weight": true,
+  "edge_encoder.mlp.2.bias": true,
+  "convs.0.query.weight": true,
+  "convs.0.key.weight": true,
+  "convs.0.value.weight": true,
+  "convs.0.geometry.0.weight": true,
+  "convs.0.geometry.0.bias": true,
+  "convs.0.geometry.2.weight": true,
+  "convs.0.geometry.2.bias": true,
+  "convs.1.query.weight": true,
+  "convs.1.key.weight": true,
+  "convs.1.value.weight": true,
+  "convs.1.geometry.0.weight": true,
+  "convs.1.geometry.0.bias": true,
+  "convs.1.geometry.2.weight": true,
+  "convs.1.geometry.2.bias": true
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "sequence": "mulran/Sejong01",
+ "n_map": 10000,
+ "device": "cpu",
+ "arrivals": 96,
+ "repetitions": 3,
+ "places_at_end": 10140,
+ "ms": {
+  "encode": {
+   "mean": 1.5019,
+   "p95": 1.601
+  },
+  "state_update": {
+   "mean": 1.7109,
+   "p95": 1.9269
+  },
+  "query": {
+   "mean": 2.5197,
+   "p95": 2.7302
+  },
+  "update": {
+   "mean": 3.2128,
+   "p95": 3.4888
+  },
+  "processing": {
+   "mean": 5.7325,
+   "p95": 6.179
+  }
+ },
+ "resident_bytes": {
+  "places": 28635360,
+  "raw_window": 45696,
+  "constants": 605984,
+  "total": 29287040
+ },
+ "resident_mb": 29.287,
+ "resident_kb_per_place": 2.901,
+ "check": {
+  "refined_max_abs_diff": 0.0,
+  "returned_equal": true,
+  "score_max_abs_diff": 0.0
+ }
+}

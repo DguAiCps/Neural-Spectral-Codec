@@ -1,0 +1,103 @@
+{
+ "seq": "helipr/Bridge02",
+ "ref_cache": "data/preprocessed_v2/cache_ad22d735_helipr_Bridge02.npz",
+ "ref_spec": "results/pdv2_matching_mining_20261014/mining/helipr_Bridge02_spec.npz",
+ "timings_s": {
+  "read_index": 0.5176548957824707,
+  "keyframes": 0.09017395973205566,
+  "encoding": 152.7454080581665,
+  "n_scans": 25619,
+  "n_keyframes": 12591
+ },
+ "wall_s": 153.3741843700409,
+ "keyframes": {
+  "n_mine": 12591,
+  "n_ref": 12591,
+  "identical": true,
+  "n_common": 12591,
+  "jaccard": 1.0,
+  "first_divergence_index": null
+ },
+ "poses_equal_poses_gt": true,
+ "fields_on_common_keyframes": {
+  "timestamps": {
+   "worst_rel_at": [
+    0
+   ],
+   "worst_rel_values": [
+    "1690786976.04115",
+    "1690786976.04115"
+   ],
+   "shape": [
+    12591
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  },
+  "poses": {
+   "worst_rel_at": [
+    0,
+    0,
+    0
+   ],
+   "worst_rel_values": [
+    "-0.49279468978618196",
+    "-0.49279468978618196"
+   ],
+   "shape": [
+    12591,
+    4,
+    4
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  },
+  "d": {
+   "worst_rel_at": [
+    7427,
+    137
+   ],
+   "worst_rel_values": [
+    "8.0669805e-14",
+    "2.148361e-05"
+   ],
+   "shape": [
+    12591,
+    288
+   ],
+   "max_abs": 0.0029296875,
+   "max_rel_to_scale": 1.630986658855328e-07,
+   "max_rel_elem": 0.9999999962450538,
+   "exact_rate": 0.3609539221136791,
+   "exact_rows": 0.0
+  },
+  "z": {
+   "worst_rel_at": [
+    0,
+    0,
+    0
+   ],
+   "worst_rel_values": [
+    "(-0.082180195-0.06486703j)",
+    "(-0.082180195-0.06486703j)"
+   ],
+   "shape": [
+    12591,
+    16,
+    8
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  }
+ },
+ "lidar_to_pose_absent": true
+}

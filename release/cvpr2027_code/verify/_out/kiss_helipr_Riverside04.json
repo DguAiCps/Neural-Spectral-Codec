@@ -1,0 +1,196 @@
+{
+ "seq": "helipr/Riverside04",
+ "mode": "kiss",
+ "ref_cache": "data/preprocessed_v2_odom/cache_ad22d735_helipr_test_Riverside04.npz",
+ "ref_spec": "data/preprocessed_v2_odom_bevclip/testspec_helipr_Riverside04.npz",
+ "timings_s": {
+  "read_index": 0.10920476913452148,
+  "odometry": 142.13978552818298,
+  "keyframes": 0.016243696212768555,
+  "encoding": 52.8266019821167,
+  "n_scans": 6115,
+  "n_keyframes": 5590
+ },
+ "wall_s": 195.09577441215515,
+ "reader": {
+  "n_scans": 6115,
+  "n_scans_ref": 6115,
+  "timestamps": {
+   "worst_rel_at": [
+    0
+   ],
+   "worst_rel_values": [
+    "1693410527.5965304",
+    "1693410527.5965304"
+   ],
+   "shape": [
+    6115
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  },
+  "poses_gt": {
+   "worst_rel_at": [
+    0,
+    0,
+    0
+   ],
+   "worst_rel_values": [
+    "0.5572305143563283",
+    "0.5572305143563283"
+   ],
+   "shape": [
+    6115,
+    4,
+    4
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  }
+ },
+ "keyframes_on_cached_poses": {
+  "n_mine": 5590,
+  "n_ref": 5590,
+  "identical": true,
+  "n_common": 5590,
+  "jaccard": 1.0,
+  "first_divergence_index": null
+ },
+ "keyframes_output": {
+  "n_mine": 5590,
+  "n_ref": 5590,
+  "identical": true,
+  "n_common": 5590,
+  "jaccard": 1.0,
+  "first_divergence_index": null
+ },
+ "odometry_poses_vs_ref": {
+  "worst_rel_at": [
+   3598,
+   0,
+   3
+  ],
+  "worst_rel_values": [
+   "0.0057551580267668",
+   "0.005755157996142249"
+  ],
+  "shape": [
+   6115,
+   4,
+   4
+  ],
+  "max_abs": 4.6412651499849744e-11,
+  "max_rel_to_scale": 3.8914033242780187e-14,
+  "max_rel_elem": 5.321235581429408e-09,
+  "exact_rate": 0.2661896974652494,
+  "exact_rows": 0.00016353229762878168
+ },
+ "odometry_translation_max_m": 4.6412651499849744e-11,
+ "fields_on_common_keyframes": {
+  "timestamps": {
+   "worst_rel_at": [
+    0
+   ],
+   "worst_rel_values": [
+    "1693410527.5965304",
+    "1693410527.5965304"
+   ],
+   "shape": [
+    5590
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  },
+  "poses": {
+   "worst_rel_at": [
+    3236,
+    0,
+    3
+   ],
+   "worst_rel_values": [
+    "0.0057551580267668",
+    "0.005755157996142249"
+   ],
+   "shape": [
+    5590,
+    4,
+    4
+   ],
+   "max_abs": 4.6412651499849744e-11,
+   "max_rel_to_scale": 3.8914202963663415e-14,
+   "max_rel_elem": 5.321235581429408e-09,
+   "exact_rate": 0.2628689624329159,
+   "exact_rows": 0.00017889087656529517
+  },
+  "poses_gt": {
+   "worst_rel_at": [
+    0,
+    0,
+    0
+   ],
+   "worst_rel_values": [
+    "0.5572305143563283",
+    "0.5572305143563283"
+   ],
+   "shape": [
+    5590,
+    4,
+    4
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  },
+  "d": {
+   "worst_rel_at": [
+    1737,
+    136
+   ],
+   "worst_rel_values": [
+    "0.0",
+    "7.320639e-06"
+   ],
+   "shape": [
+    5590,
+    288
+   ],
+   "max_abs": 0.001953125,
+   "max_rel_to_scale": 9.809371540050732e-08,
+   "max_rel_elem": 1.0,
+   "exact_rate": 0.3391895249453389,
+   "exact_rows": 0.0
+  },
+  "z": {
+   "worst_rel_at": [
+    0,
+    0,
+    0
+   ],
+   "worst_rel_values": [
+    "(-0.011434938-0.00063019403j)",
+    "(-0.011434938-0.00063019403j)"
+   ],
+   "shape": [
+    5590,
+    16,
+    8
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  }
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "seq": "kitti360/0000",
+ "mode": "kiss",
+ "ref_cache": "data/preprocessed_v2_odom/cache_fecdaef7_kitti360_test_0000.npz",
+ "ref_spec": "data/preprocessed_v2_odom_bevclip/testspec_kitti360_0000.npz",
+ "timings_s": {
+  "read_index": 0.10020637512207031,
+  "odometry": 1164.4442698955536,
+  "keyframes": 0.042736053466796875,
+  "encoding": 152.0765471458435,
+  "n_scans": 11501,
+  "n_keyframes": 8089
+ },
+ "wall_s": 1316.6674749851227,
+ "reader": {
+  "n_scans": 11501,
+  "n_scans_ref": 11501,
+  "timestamps": {
+   "worst_rel_at": [
+    0
+   ],
+   "worst_rel_values": [
+    "0.1",
+    "0.1"
+   ],
+   "shape": [
+    11501
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  },
+  "poses_gt": {
+   "worst_rel_at": [
+    0,
+    0,
+    0
+   ],
+   "worst_rel_values": [
+    "-0.3800985754",
+    "-0.3800985754"
+   ],
+   "shape": [
+    11501,
+    4,
+    4
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  }
+ },
+ "keyframes_on_cached_poses": {
+  "n_mine": 8089,
+  "n_ref": 8089,
+  "identical": true,
+  "n_common": 8089,
+  "jaccard": 1.0,
+  "first_divergence_index": null
+ },
+ "keyframes_output": {
+  "n_mine": 8089,
+  "n_ref": 8089,
+  "identical": true,
+  "n_common": 8089,
+  "jaccard": 1.0,
+  "first_divergence_index": null
+ },
+ "odometry_poses_vs_ref": {
+  "worst_rel_at": [
+   6020,
+   2,
+   1
+  ],
+  "worst_rel_values": [
+   "-1.8437622258411085e-06",
+   "-1.8437622269149023e-06"
+  ],
+  "shape": [
+   11501,
+   4,
+   4
+  ],
+  "max_abs": 3.637978807091713e-12,
+  "max_rel_to_scale": 4.776621774207638e-15,
+  "max_rel_elem": 5.823927922779839e-10,
+  "exact_rate": 0.31816798539257457,
+  "exact_rows": 8.694896095991653e-05
+ },
+ "odometry_translation_max_m": 3.637978807091713e-12,
+ "fields_on_common_keyframes": {
+  "timestamps": {
+   "worst_rel_at": [
+    0
+   ],
+   "worst_rel_values": [
+    "0.1",
+    "0.1"
+   ],
+   "shape": [
+    8089
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  },
+  "poses": {
+   "worst_rel_at": [
+    5247,
+    1,
+    2
+   ],
+   "worst_rel_values": [
+    "-1.7481624864583434e-05",
+    "-1.748162486300874e-05"
+   ],
+   "shape": [
+    8089,
+    4,
+    4
+   ],
+   "max_abs": 3.637978807091713e-12,
+   "max_rel_to_scale": 4.7767966292927085e-15,
+   "max_rel_elem": 9.007716660537744e-11,
+   "exact_rate": 0.3149184077141797,
+   "exact_rows": 0.00012362467548522686
+  },
+  "poses_gt": {
+   "worst_rel_at": [
+    0,
+    0,
+    0
+   ],
+   "worst_rel_values": [
+    "-0.3800985754",
+    "-0.3800985754"
+   ],
+   "shape": [
+    8089,
+    4,
+    4
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  },
+  "d": {
+   "worst_rel_at": [
+    1111,
+    209
+   ],
+   "worst_rel_values": [
+    "0.0011791746",
+    "0.0011868012"
+   ],
+   "shape": [
+    8089,
+    288
+   ],
+   "max_abs": 0.001953125,
+   "max_rel_to_scale": 1.4148299933205877e-07,
+   "max_rel_elem": 0.00642618184529079,
+   "exact_rate": 0.3678894348978723,
+   "exact_rows": 0.0
+  },
+  "z": {
+   "worst_rel_at": [
+    0,
+    0,
+    0
+   ],
+   "worst_rel_values": [
+    "(0.035335347-0.1733572j)",
+    "(0.035335347-0.1733572j)"
+   ],
+   "shape": [
+    8089,
+    16,
+    8
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  }
+ }
+}

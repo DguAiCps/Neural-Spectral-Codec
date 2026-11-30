@@ -1,0 +1,123 @@
+{
+ "seq": "kitti/06",
+ "ref_cache": "data/preprocessed_v2/cache_fecdaef7_kitti_06.npz",
+ "ref_spec": "results/pdv2_matching_mining_20261014/mining/kitti_06_spec.npz",
+ "timings_s": {
+  "read_index": 0.04546666145324707,
+  "keyframes": 0.002062559127807617,
+  "encoding": 39.81865382194519,
+  "n_scans": 1101,
+  "n_keyframes": 996
+ },
+ "wall_s": 39.866695165634155,
+ "keyframes": {
+  "n_mine": 996,
+  "n_ref": 996,
+  "identical": true,
+  "n_common": 996,
+  "jaccard": 1.0,
+  "first_divergence_index": null
+ },
+ "poses_equal_poses_gt": true,
+ "fields_on_common_keyframes": {
+  "timestamps": {
+   "worst_rel_at": [
+    0
+   ],
+   "worst_rel_values": [
+    "0.0",
+    "0.0"
+   ],
+   "shape": [
+    996
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  },
+  "poses": {
+   "worst_rel_at": [
+    0,
+    0,
+    0
+   ],
+   "worst_rel_values": [
+    "1.0",
+    "1.0"
+   ],
+   "shape": [
+    996,
+    4,
+    4
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  },
+  "d": {
+   "worst_rel_at": [
+    805,
+    263
+   ],
+   "worst_rel_values": [
+    "0.0023832524",
+    "0.0023214908"
+   ],
+   "shape": [
+    996,
+    288
+   ],
+   "max_abs": 0.001953125,
+   "max_rel_to_scale": 1.4988539762497593e-07,
+   "max_rel_elem": 0.026604278705053303,
+   "exact_rate": 0.36168284248103527,
+   "exact_rows": 0.0
+  },
+  "z": {
+   "worst_rel_at": [
+    0,
+    0,
+    0
+   ],
+   "worst_rel_values": [
+    "(0.0015160257+0.030769775j)",
+    "(0.0015160257+0.030769775j)"
+   ],
+   "shape": [
+    996,
+    16,
+    8
+   ],
+   "max_abs": 0.0,
+   "max_rel_to_scale": 0.0,
+   "max_rel_elem": 0.0,
+   "exact_rate": 1.0,
+   "exact_rows": 1.0
+  }
+ },
+ "lidar_to_pose": {
+  "worst_rel_at": [
+   0,
+   0,
+   0
+  ],
+  "worst_rel_values": [
+   "-0.001857739385241",
+   "-0.001857739385241"
+  ],
+  "shape": [
+   1,
+   4,
+   4
+  ],
+  "max_abs": 0.0,
+  "max_rel_to_scale": 0.0,
+  "max_rel_elem": 0.0,
+  "exact_rate": 1.0,
+  "exact_rows": 1.0
+ }
+}

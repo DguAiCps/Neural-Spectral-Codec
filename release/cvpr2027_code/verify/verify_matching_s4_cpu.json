@@ -1,0 +1,322 @@
+{
+ "kitti/08": {
+  "queries": 3023,
+  "query_equal": true,
+  "key_bitwise_equal": true,
+  "aux_bitwise_equal": true,
+  "candidate_union_equal_rate": 1.0,
+  "vs_stored": {
+   "returned_equal_rate": 1.0,
+   "score_bitwise_equal_rate": 0.29639431028779356,
+   "score_max_abs_diff": 3.814697265625e-06,
+   "score_max_abs_diff_same_returned": 3.814697265625e-06
+  },
+  "vs_reference_same_device": {
+   "returned_equal_rate": 1.0,
+   "score_bitwise_equal_rate": 1.0,
+   "score_max_abs_diff": 0.0,
+   "plan_equal": true
+  },
+  "reference_cpu_vs_stored": {
+   "returned_equal_rate": 1.0,
+   "score_max_abs_diff": 3.814697265625e-06
+  },
+  "min_past_equal": true,
+  "top1_dist_equal_where_returned_equal": true,
+  "metrics_mine": {
+   "AP": 0.9116349893969621,
+   "max_F1": 0.920704845814978,
+   "R@100P": 0.5914893617021276,
+   "R@1": 0.9361702127659575,
+   "n_pos": 235
+  },
+  "metrics_stored": {
+   "AP": 0.9116349893969621,
+   "max_F1": 0.920704845814978,
+   "R@100P": 0.5914893617021276,
+   "R@1": 0.9361702127659575,
+   "n_pos": 235
+  },
+  "seconds": 17.6
+ },
+ "kitti360/0000": {
+  "queries": 8044,
+  "query_equal": true,
+  "key_bitwise_equal": true,
+  "aux_bitwise_equal": true,
+  "candidate_union_equal_rate": 1.0,
+  "vs_stored": {
+   "returned_equal_rate": 1.0,
+   "score_bitwise_equal_rate": 0.29947787170561907,
+   "score_max_abs_diff": 4.649162292480469e-06,
+   "score_max_abs_diff_same_returned": 4.649162292480469e-06
+  },
+  "vs_reference_same_device": {
+   "returned_equal_rate": 1.0,
+   "score_bitwise_equal_rate": 1.0,
+   "score_max_abs_diff": 0.0,
+   "plan_equal": true
+  },
+  "reference_cpu_vs_stored": {
+   "returned_equal_rate": 1.0,
+   "score_max_abs_diff": 4.649162292480469e-06
+  },
+  "min_past_equal": true,
+  "top1_dist_equal_where_returned_equal": true,
+  "metrics_mine": {
+   "AP": 0.9308205147869298,
+   "max_F1": 0.8745819397993311,
+   "R@100P": 0.6673427991886409,
+   "R@1": 0.9746450304259635,
+   "n_pos": 1972
+  },
+  "metrics_stored": {
+   "AP": 0.9308205147869298,
+   "max_F1": 0.8745819397993311,
+   "R@100P": 0.6673427991886409,
+   "R@1": 0.9746450304259635,
+   "n_pos": 1972
+  },
+  "seconds": 163.6
+ },
+ "helipr/Town01": {
+  "queries": 7671,
+  "query_equal": true,
+  "key_bitwise_equal": true,
+  "aux_bitwise_equal": true,
+  "candidate_union_equal_rate": 1.0,
+  "vs_stored": {
+   "returned_equal_rate": 1.0,
+   "score_bitwise_equal_rate": 0.25524703428496937,
+   "score_max_abs_diff": 7.867813110351562e-06,
+   "score_max_abs_diff_same_returned": 7.867813110351562e-06
+  },
+  "vs_reference_same_device": {
+   "returned_equal_rate": 1.0,
+   "score_bitwise_equal_rate": 1.0,
+   "score_max_abs_diff": 0.0,
+   "plan_equal": true
+  },
+  "reference_cpu_vs_stored": {
+   "returned_equal_rate": 1.0,
+   "score_max_abs_diff": 7.867813110351562e-06
+  },
+  "min_past_equal": true,
+  "top1_dist_equal_where_returned_equal": true,
+  "metrics_mine": {
+   "AP": 0.8377921696933881,
+   "max_F1": 0.8447552447552447,
+   "R@100P": 0.5800508259212198,
+   "R@1": 0.860864040660737,
+   "n_pos": 1574
+  },
+  "metrics_stored": {
+   "AP": 0.8377921696933881,
+   "max_F1": 0.8447552447552447,
+   "R@100P": 0.5800508259212198,
+   "R@1": 0.860864040660737,
+   "n_pos": 1574
+  },
+  "seconds": 135.1
+ },
+ "helipr/KAIST05": {
+  "queries": 6084,
+  "query_equal": true,
+  "key_bitwise_equal": true,
+  "aux_bitwise_equal": true,
+  "candidate_union_equal_rate": 1.0,
+  "vs_stored": {
+   "returned_equal_rate": 1.0,
+   "score_bitwise_equal_rate": 0.25213675213675213,
+   "score_max_abs_diff": 9.059906005859375e-06,
+   "score_max_abs_diff_same_returned": 9.059906005859375e-06
+  },
+  "vs_reference_same_device": {
+   "returned_equal_rate": 1.0,
+   "score_bitwise_equal_rate": 1.0,
+   "score_max_abs_diff": 0.0,
+   "plan_equal": true
+  },
+  "reference_cpu_vs_stored": {
+   "returned_equal_rate": 1.0,
+   "score_max_abs_diff": 9.059906005859375e-06
+  },
+  "min_past_equal": true,
+  "top1_dist_equal_where_returned_equal": true,
+  "metrics_mine": {
+   "AP": 0.9500225401205307,
+   "max_F1": 0.9473684210526316,
+   "R@100P": 0.6682464454976303,
+   "R@1": 0.955523149835946,
+   "n_pos": 2743
+  },
+  "metrics_stored": {
+   "AP": 0.9500223443287232,
+   "max_F1": 0.9473684210526316,
+   "R@100P": 0.6678818811520233,
+   "R@1": 0.955523149835946,
+   "n_pos": 2743
+  },
+  "seconds": 78.0
+ },
+ "mulran/DCC01": {
+  "queries": 4585,
+  "query_equal": true,
+  "key_bitwise_equal": true,
+  "aux_bitwise_equal": true,
+  "candidate_union_equal_rate": 1.0,
+  "vs_stored": {
+   "returned_equal_rate": 1.0,
+   "score_bitwise_equal_rate": 0.2505997818974918,
+   "score_max_abs_diff": 6.4373016357421875e-06,
+   "score_max_abs_diff_same_returned": 6.4373016357421875e-06
+  },
+  "vs_reference_same_device": {
+   "returned_equal_rate": 1.0,
+   "score_bitwise_equal_rate": 1.0,
+   "score_max_abs_diff": 0.0,
+   "plan_equal": true
+  },
+  "reference_cpu_vs_stored": {
+   "returned_equal_rate": 1.0,
+   "score_max_abs_diff": 6.4373016357421875e-06
+  },
+  "min_past_equal": true,
+  "top1_dist_equal_where_returned_equal": true,
+  "metrics_mine": {
+   "AP": 0.8392934513858449,
+   "max_F1": 0.87586031098649,
+   "R@100P": 0.7714675147660155,
+   "R@1": 0.8491594729668333,
+   "n_pos": 2201
+  },
+  "metrics_stored": {
+   "AP": 0.8392934513858449,
+   "max_F1": 0.87586031098649,
+   "R@100P": 0.7714675147660155,
+   "R@1": 0.8491594729668333,
+   "n_pos": 2201
+  },
+  "seconds": 94.2
+ },
+ "nclt/2012-01-08": {
+  "queries": 7026,
+  "query_equal": true,
+  "key_bitwise_equal": true,
+  "aux_bitwise_equal": true,
+  "candidate_union_equal_rate": 1.0,
+  "vs_stored": {
+   "returned_equal_rate": 1.0,
+   "score_bitwise_equal_rate": 0.3444349558781668,
+   "score_max_abs_diff": 4.649162292480469e-06,
+   "score_max_abs_diff_same_returned": 4.649162292480469e-06
+  },
+  "vs_reference_same_device": {
+   "returned_equal_rate": 1.0,
+   "score_bitwise_equal_rate": 1.0,
+   "score_max_abs_diff": 0.0,
+   "plan_equal": true
+  },
+  "reference_cpu_vs_stored": {
+   "returned_equal_rate": 1.0,
+   "score_max_abs_diff": 4.649162292480469e-06
+  },
+  "min_past_equal": true,
+  "top1_dist_equal_where_returned_equal": true,
+  "metrics_mine": {
+   "AP": 0.9226806557220257,
+   "max_F1": 0.9096440523273501,
+   "R@100P": 0.7280139778683751,
+   "R@1": 0.9336051252184042,
+   "n_pos": 1717
+  },
+  "metrics_stored": {
+   "AP": 0.9226806557220257,
+   "max_F1": 0.9096440523273501,
+   "R@100P": 0.7280139778683751,
+   "R@1": 0.9336051252184042,
+   "n_pos": 1717
+  },
+  "seconds": 252.7
+ },
+ "mcd/kth_day_06": {
+  "queries": 1518,
+  "query_equal": true,
+  "key_bitwise_equal": true,
+  "aux_bitwise_equal": true,
+  "candidate_union_equal_rate": 1.0,
+  "vs_stored": {
+   "returned_equal_rate": 1.0,
+   "score_bitwise_equal_rate": 0.29907773386034253,
+   "score_max_abs_diff": 4.649162292480469e-06,
+   "score_max_abs_diff_same_returned": 4.649162292480469e-06
+  },
+  "vs_reference_same_device": {
+   "returned_equal_rate": 1.0,
+   "score_bitwise_equal_rate": 1.0,
+   "score_max_abs_diff": 0.0,
+   "plan_equal": true
+  },
+  "reference_cpu_vs_stored": {
+   "returned_equal_rate": 1.0,
+   "score_max_abs_diff": 4.649162292480469e-06
+  },
+  "min_past_equal": true,
+  "top1_dist_equal_where_returned_equal": true,
+  "metrics_mine": {
+   "AP": 0.9279947421023115,
+   "max_F1": 0.934959349593496,
+   "R@100P": 0.8062015503875969,
+   "R@1": 0.937984496124031,
+   "n_pos": 129
+  },
+  "metrics_stored": {
+   "AP": 0.9279947421023115,
+   "max_F1": 0.934959349593496,
+   "R@100P": 0.8062015503875969,
+   "R@1": 0.937984496124031,
+   "n_pos": 129
+  },
+  "seconds": 13.4
+ },
+ "mcd/tuhh_night_07": {
+  "queries": 779,
+  "query_equal": true,
+  "key_bitwise_equal": true,
+  "aux_bitwise_equal": true,
+  "candidate_union_equal_rate": 1.0,
+  "vs_stored": {
+   "returned_equal_rate": 1.0,
+   "score_bitwise_equal_rate": 0.36713735558408217,
+   "score_max_abs_diff": 3.2186508178710938e-06,
+   "score_max_abs_diff_same_returned": 3.2186508178710938e-06
+  },
+  "vs_reference_same_device": {
+   "returned_equal_rate": 1.0,
+   "score_bitwise_equal_rate": 1.0,
+   "score_max_abs_diff": 0.0,
+   "plan_equal": true
+  },
+  "reference_cpu_vs_stored": {
+   "returned_equal_rate": 1.0,
+   "score_max_abs_diff": 3.2186508178710938e-06
+  },
+  "min_past_equal": true,
+  "top1_dist_equal_where_returned_equal": true,
+  "metrics_mine": {
+   "AP": 0.9597800925925926,
+   "max_F1": 0.9772727272727272,
+   "R@100P": 0.9508928571428571,
+   "R@1": 0.9598214285714286,
+   "n_pos": 224
+  },
+  "metrics_stored": {
+   "AP": 0.9597800925925926,
+   "max_F1": 0.9772727272727272,
+   "R@100P": 0.9508928571428571,
+   "R@1": 0.9598214285714286,
+   "n_pos": 224
+  },
+  "seconds": 4.2
+ }
+}

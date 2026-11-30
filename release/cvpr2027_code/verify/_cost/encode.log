@@ -1,0 +1,22 @@
+  odometry scan 0/21099 (39.8 Hz)
+  odometry scan 2000/21099 (26.8 Hz)
+  odometry scan 4000/21099 (23.8 Hz)
+  odometry scan 6000/21099 (22.9 Hz)
+  odometry scan 8000/21099 (23.4 Hz)
+  odometry scan 10000/21099 (23.8 Hz)
+  odometry scan 12000/21099 (24.2 Hz)
+  odometry scan 14000/21099 (23.7 Hz)
+  odometry scan 16000/21099 (23.6 Hz)
+  odometry scan 18000/21099 (23.2 Hz)
+  odometry scan 20000/21099 (22.3 Hz)
+  encoding keyframe 0/18478
+  encoding keyframe 2000/18478
+  encoding keyframe 4000/18478
+  encoding keyframe 6000/18478
+  encoding keyframe 8000/18478
+  encoding keyframe 10000/18478
+  encoding keyframe 12000/18478
+  encoding keyframe 14000/18478
+  encoding keyframe 16000/18478
+  encoding keyframe 18000/18478
+mulran/Sejong01: 18478 keyframes of 21099 scans -> verify/_cost/mulran_Sejong01.npz  read_index 1.5s  odometry 949.4s  keyframes 0.0s  encoding 271.4s
